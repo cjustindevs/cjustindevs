@@ -1,6 +1,6 @@
 # Carl Justin Lumanglas
 
-BSIT student and aspiring full-stack developer from Oriental Mindoro, Philippines.
+BSIT student and aspiring software developer from Oriental Mindoro, Philippines.
 
 ## About me
 
