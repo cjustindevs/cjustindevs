@@ -6,8 +6,6 @@
 
 I'm a aspiring software developer and BSIT student at Divine Word College of Calapan. I like building whole systems: the database, the logic behind it, and the screens that people use every day.
 
-I work with **C#** and **Java**. With C# and ASP.NET Core, a partner and I built the St. Paul Pet Clinic Management System, which follows a visit from the appointment to the bill. I also build for the web with Laravel and JavaScript, and for Android with Kotlin.
-
 Lately I have been making tools for other developers. **leakwhy** finds where personal data leaks out of a program, and **brokewhy** tracks down the commit behind an error.
 
 ## What I work with
