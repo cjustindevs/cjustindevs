@@ -14,10 +14,10 @@ I study Information Technology at Divine Word College of Calapan. I like buildin
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[COMPASS](https://github.com/cjustindevs/compassv1)** | Web platform for supervised student peer support, with chat, voice calls and referrals to professionals | Laravel, PostgreSQL, Alpine.js, Tailwind CSS |
 | **[leakwhy](https://github.com/cjustindevs/leakwhy)** | Command-line tool that finds personal data leaks in 8 languages and shows which commit caused each one | Python, tree-sitter, Git |
 | **[VYRON](https://github.com/cjustindevs/vyron)** | Fitness web app with workout logging, progress tracking and an AI coach | Laravel, Alpine.js, Tailwind CSS, Groq |
 | **[Nudge](https://github.com/cjustindevs/nudge)** | Android planner for students, with tasks, class schedules, focus sessions and an AI study buddy | Kotlin, Jetpack Compose, Room |
+| **[COMPASS](https://github.com/cjustindevs/compassv1)** | Web platform for supervised student peer support, with chat, voice calls and referrals to professionals | Laravel, PostgreSQL, Alpine.js, Tailwind CSS |
 | **[PLAYABLE Clothing](https://github.com/cjustindevs/playableclothing)** | Streetwear store demo where you build an outfit piece by piece | HTML, CSS, JavaScript |
 | **[Playventory](https://github.com/cjustindevs/playventory_system)** | Web system for lending games and consoles, with approvals, penalties and reports | Laravel, Alpine.js, Tailwind CSS |
 | **[St. Paul Pet Clinic](https://github.com/cjustindevs/St.-Paul-Pet-Ciinic-Management-System)** | Clinic system for appointments, pet records and billing, made with a partner | C#, ASP.NET Core, MySQL |
