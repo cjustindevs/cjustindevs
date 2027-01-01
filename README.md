@@ -30,10 +30,20 @@ Lately I have been making tools for other developers. **leakwhy** finds where pe
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 </p>
 
+**Beginner, still learning**
+
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white">
+</p>
+
 ## Projects
 
 | Project | What it does | Built with |
 |---|---|---|
+| **[ParaPo](https://github.com/cjustindevs/ParaPo)** | Shows when the next jeepney or van comes and the chance of a seat, with apps for commuters, drivers and the operator. [Try the demo](https://cjustindevs.vercel.app/parapo/demo.html) | React, TypeScript, Node.js, PostgreSQL |
 | **[brokewhy](https://github.com/cjustindevs/brokewhy)** | Command-line tool that reads error logs in 8 languages, finds the broken file, and names the commit behind the error | Python, Git |
 | **[leakwhy](https://github.com/cjustindevs/leakwhy)** | Command-line tool that finds personal data leaks in 8 languages and shows which commit caused each one | Python, tree-sitter, Git |
 | **[St. Paul Pet Clinic](https://github.com/cjustindevs/St.-Paul-Pet-Ciinic-Management-System)** | Clinic system for appointments, pet records and billing, made with a partner | C#, ASP.NET Core, MySQL |
