@@ -1,6 +1,6 @@
 # Carl Justin Lumanglas
 
-**Software Developer** · Oriental Mindoro, Philippines
+**Future Software Developer** · Oriental Mindoro, Philippines
 
 ## About me
 
